@@ -1,0 +1,43 @@
+content:
+  - name: alerts
+    label: Alerty prawne
+    type: file
+    path: data/alerts.json
+    format: json
+    list: true
+    fields:
+      - { name: id, label: "ID (krótka nazwa bez spacji, np. zmiana-pzp-2027)", type: string }
+      - { name: t, label: Tytuł, type: string }
+      - { name: lvl, label: "Poziom: pilne / wazne / info", type: string }
+      - { name: area, label: "Obszar (np. Pzp, Prawo budowlane)", type: string }
+      - { name: d, label: Data alertu, type: date }
+      - { name: st, label: "Status (projekt / uchwalona / ogłoszona / obowiązuje)", type: string }
+      - { name: eff, label: Wejście w życie lub termin, type: string }
+      - { name: b, label: "Opis (akapity oddziel pustą linią)", type: text }
+      - { name: src, label: "Link do źródła (musi zaczynać się od https://)", type: string }
+      - { name: aid, label: "ID powiązanego artykułu (opcjonalnie)", type: string }
+  - name: articles
+    label: Artykuły
+    type: file
+    path: data/articles.json
+    format: json
+    list: true
+    fields:
+      - { name: id, label: "ID (krótka nazwa bez spacji, np. nowy-wyrok)", type: string }
+      - { name: t, label: Tytuł, type: string }
+      - { name: c, label: "Dział: zamowienia-publiczne / prawo-budowlane / drogi / zmiany / statystyki", type: string }
+      - { name: d, label: Data, type: date }
+      - { name: l, label: Wstęp (1–2 zdania), type: text }
+      - { name: p, label: Akapity treści, type: text, list: true }
+      - { name: k, label: Co z tym zrobić (jedna pozycja na wpis), type: string, list: true }
+      - { name: v, label: Czego nie jestem pewien, type: text }
+  - name: kio
+    label: Wyroki KIO
+    type: file
+    path: data/kio.json
+    format: json
+    list: true
+    fields:
+      - { name: d, label: Data wyroku, type: date }
+      - { name: s, label: Sygnatura, type: string }
+      - { name: t, label: Temat, type: string }

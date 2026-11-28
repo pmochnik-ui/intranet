@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dz1542",
+    "lvl": "wazne",
+    "area": "Pzp",
+    "d": "2026-11-23",
+    "t": "Nowe wyłączenie z Pzp: zamówienia zarządzających obszarami inwestycyjnymi",
+    "st": "ogłoszona",
+    "eff": "od 1.01.2027",
+    "src": "",
+    "aid": "",
+    "b": "Ustawa z 22 października 2026 r. o zmianie ustawy o wspieraniu nowych inwestycji (Dz.U. 2026 poz. 1542) zmienia art. 11 ust. 5 pkt 9 Pzp: ustawy nie stosuje się do zamówień udzielanych przez zarządzającego obszarem w rozumieniu art. 2 pkt 4 ustawy o wspieraniu nowych inwestycji.\n\nZarządzający obszarem będący zamawiającym z art. 4 pkt 3 Pzp ma udzielać takich zamówień w sposób zapewniający przejrzystość i równe traktowanie oraz zamieścić ogłoszenie o udzielanym zamówieniu w BIP na swojej stronie. Po udzieleniu publikuje też informację o wykonawcy (art. 7 ust. 4–6 zmienianej ustawy).\n\nUstawa wchodzi w życie 1 stycznia 2027 r. (wybrane przepisy 31 grudnia 2027 r. i 1 stycznia 2029 r.). Ustawa o specjalnych strefach ekonomicznych traci moc 31 grudnia 2027 r.\n\nDla firmy (interpretacja – potwierdź z prawnikiem): roboty zlecane przez zarządzających obszarami mogą nie podlegać procedurom Pzp, a więc i odwołaniom do KIO. Ogłoszeń szukaj w BIP zamawiającego."
+  },
+  {
+    "id": "ud409-alert",
+    "lvl": "wazne",
+    "area": "Pzp",
+    "d": "2026-06-02",
+    "t": "Projekt UD409: droższe odwołania i zmiany w rażąco niskiej cenie",
+    "st": "projekt",
+    "eff": "plan: 2027",
+    "src": "",
+    "aid": "ud409",
+    "b": "Wyższe wpisy od odwołań, zmiany w art. 224 Pzp i nowe zasady współpracy zamawiających z KIO. To jeszcze projekt – śledź etap prac legislacyjnych."
+  },
+  {
+    "id": "certyfikacja",
+    "lvl": "wazne",
+    "area": "Pzp",
+    "d": "2026-07-12",
+    "t": "Certyfikacja wykonawców zamówień publicznych",
+    "st": "obowiązuje",
+    "eff": "od 12.07.2026; część od 1.01.2027",
+    "src": "",
+    "aid": "cztery",
+    "b": "Ustawa obowiązuje od 12 lipca 2026 r.; część rozwiązań wchodzi w życie 1 stycznia 2027 r. i zależy od przepisów wykonawczych. Zakres w robotach budowlanych do potwierdzenia."
+  },
+  {
+    "id": "ict-alert",
+    "lvl": "info",
+    "area": "Pzp",
+    "d": "2026-04-03",
+    "t": "Nowa podstawa odrzucenia oferty: produkty ICT dostawców wysokiego ryzyka",
+    "st": "obowiązuje",
+    "eff": "od 3.04.2026",
+    "src": "",
+    "aid": "cztery",
+    "b": "Art. 226 ust. 1 pkt 19 Pzp: zamawiający odrzuca ofertę obejmującą produkt ICT typu wskazanego w decyzji o dostawcy wysokiego ryzyka."
+  }
+]

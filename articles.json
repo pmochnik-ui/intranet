@@ -1,0 +1,172 @@
+[
+  {
+    "id": "waloryzacja",
+    "c": "drogi",
+    "d": "2026-06-01",
+    "t": "Waloryzacja GDDKiA do 25 proc.: co to znaczy dla wykonawców",
+    "l": "Minister Infrastruktury podniósł limit waloryzacji starszych kontraktów drogowych z 15 do 25 procent. Zmiana obejmuje 67 inwestycji i ok. 2 mld zł.",
+    "p": [
+      "Limit waloryzacji to maksymalna podwyżka wynagrodzenia, jaką wykonawca może dostać za wzrost cen paliwa, asfaltu, cementu czy stali. Decyzja dotyczy 855 km dróg, w których oferty złożono przed 24 lutego 2022 r. Pieniądze trafią do 21 firm i konsorcjów, a GDDKiA informowała o podpisaniu 66 z 67 aneksów.",
+      "Wskaźnik liczy się z koszyka: paliwa, cement, asfalt, stal, kruszywa, płace w branży i inflacja CPI. Dla umów z ofertami po lutym 2022 limit ma zostać na poziomie 10 proc. GDDKiA zapowiedziała analogiczne działania wobec projektantów i nadzoru."
+    ],
+    "k": [
+      "Sprawdź, czy Wasz kontrakt jest objęty zmianą (data oferty, okres umowy dłuższy niż 12 miesięcy).",
+      "Przy nowych przetargach nie zakładaj waloryzacji – GDDKiA podkreśla, że nie zwalnia ona z rzetelnej wyceny.",
+      "Zbieraj faktury i wskaźniki cen, żeby szybko rozliczyć aneks."
+    ],
+    "v": "Informacje z komunikatów GDDKiA i prasy; brzmienie aneksu oceń na własnym kontrakcie. Szczegółów dla projektantów i nadzoru nie sprawdzałem."
+  },
+  {
+    "id": "ziw",
+    "c": "zamowienia-publiczne",
+    "d": "2026-07-17",
+    "t": "„Zaprojektuj i wybuduj”: ryzyko wyceny zostaje po stronie wykonawcy",
+    "l": "Dwa wyroki KIO z lipca 2026 r. (KIO 2586/26 i 2602/26) pokazują, że przy tej formule oferta opiera się na wstępnej koncepcji, a nie na gotowym projekcie.",
+    "p": [
+      "W sprawie z udziałem GDDKiA i PORR Izba oddaliła odwołanie i obciążyła kosztami wykonawcę. Wskazała, że wiążąca dokumentacja jeszcze nie istnieje, a PFU (ogólny opis zamówienia) służy oszacowaniu kosztów i przygotowaniu oferty.",
+      "W KIO 2602/26, dotyczącej inwestycji na DK25, omawiano m.in. założone ilości robót ziemnych. KIO podkreśliła, że wykonawcy kalkulują ofertę na podstawie koncepcji, którą dopiero sprecyzuje projekt zgodny z PFU, przepisami i sztuką budowlaną."
+    ],
+    "k": [
+      "Pytania do zamawiającego zadawaj przed terminem – po wyborze oferty argument „nie wiedzieliśmy” zwykle nie zadziała.",
+      "Spisuj założenia wyceny (bilans mas ziemnych, rozbiórki, sieci).",
+      "Kierownik budowy: różnice między projektem a założeniami z oferty zgłaszaj na piśmie."
+    ],
+    "v": "Znam fragmenty wyroków. Wyniku KIO 2602/26 nie ustaliłem."
+  },
+  {
+    "id": "ud409",
+    "c": "zmiany",
+    "d": "2026-06-02",
+    "t": "Projekt UD409: droższe odwołania i nowe zasady rażąco niskiej ceny",
+    "l": "Prezes UZP przygotowała dużą nowelizację Pzp. To jeszcze projekt, ale może zmienić opłacalność walki o przetarg.",
+    "p": [
+      "Projekt opublikowano w RCL 2 czerwca 2026 r. Zakłada wyższe wpisy od odwołań (wg prasy od 12 do 100 tys. zł zależnie od rodzaju i wartości zamówienia), koniec automatycznego wzywania do wyjaśnień przy cenie niższej o ok. 30 proc. (art. 224 Pzp) oraz 2 dni robocze dla zamawiającego na przekazanie danych Prezesowi KIO.",
+      "Sąd zamówień publicznych ma częściej rozstrzygać sprawę co do istoty, zamiast zwracać ją do KIO. Uchwalenie planowano na IV kwartał 2026 r., a wejście w życie na 2027 r."
+    ],
+    "k": [
+      "Policz, ile kosztowałoby odwołanie przy wyższych wpisach.",
+      "Kalkulację bardzo niskiej oferty przygotuj tak, by dało się ją obronić bez wezwania.",
+      "Nie traktuj projektu jako obowiązującego prawa."
+    ],
+    "v": "Nie sprawdziłem, czy projekt trafił do Sejmu ani w jakim kształcie."
+  },
+  {
+    "id": "cztery",
+    "c": "zmiany",
+    "d": "2026-07-12",
+    "t": "Cztery zmiany w Pzp z 2026 roku, które warto znać",
+    "l": "Od progu stosowania ustawy po certyfikację wykonawców – krótki przegląd tego, co już obowiązuje lub zaczyna obowiązywać.",
+    "p": [
+      "Od 1 stycznia 2026 r. Pzp stosuje się od 170 000 zł netto (kwota nie zmienia się w 2027 r.). Od 13 marca KIO może prowadzić rozprawy zdalnie (art. 508a). Od 3 kwietnia zamawiający odrzuca ofertę z produktem ICT dostawcy wysokiego ryzyka (art. 226 ust. 1 pkt 19).",
+      "Ustawa o certyfikacji wykonawców obowiązuje od 12 lipca 2026 r.; część rozwiązań ma wejść w życie 1 stycznia 2027 r. i zależy od przepisów wykonawczych (rozporządzenie MFiG z 13.10.2026)."
+    ],
+    "k": [
+      "Sprawdź, czy zlecenia poniżej 170 tys. zł netto nadal wymagają u Was procedur przetargowych.",
+      "Przy instalacjach teletechnicznych i systemach ITS pytaj dostawców o pochodzenie komponentów."
+    ],
+    "v": "Zakres certyfikacji w robotach budowlanych i dokładne daty – sprawdź w ustawie i rozporządzeniu. Wpływ ICT na drogownictwo to moja interpretacja."
+  },
+  {
+    "id": "zmowa",
+    "c": "zamowienia-publiczne",
+    "d": "2026-08-26",
+    "t": "Zmowa przetargowa: wyrok KIO może zamknąć drogę do kolejnych przetargów",
+    "l": "Prawomocny wyrok KIO stwierdzający porozumienie zakłócające konkurencję jest podstawą do wykluczenia wykonawcy (KIO 3136/26, 3160/26).",
+    "p": [
+      "Izba wskazała, że zamawiający może oprzeć wykluczenie na wcześniejszym wyroku Izby dotyczącym art. 108 ust. 1 pkt 5 Pzp. Jedna sprawa może więc ograniczyć udział w wielu postępowaniach. Wspomniano też, że interes w uzyskaniu zamówienia nie jest ograniczony do jednego konkretnego postępowania."
+    ],
+    "k": [
+      "Zasady kontaktów z konkurentami (konsorcja, podwykonawstwo) powinny być spisane i znane handlowcom.",
+      "Przy konsorcjach sprawdzaj, kto z kim startuje w tym samym przetargu."
+    ],
+    "v": "Pełne tezy i stan faktyczny."
+  },
+  {
+    "id": "dosw",
+    "c": "zamowienia-publiczne",
+    "d": "2026-09-15",
+    "t": "Doświadczenie „pożyczone” od innej firmy: zamawiający sprawdza realny udział",
+    "l": "KIO 4238/26 dotyczyła warunku doświadczenia przy budowie dużych budynków i wykorzystania zasobów innego podmiotu.",
+    "p": [
+      "Warunek wymagał dwóch robót o kubaturze min. 9 000 m³, w tym robót konstrukcyjno-budowlanych. Część doświadczenia wykonawca opierał na podmiocie udostępniającym, a zamawiający oceniał dowody należytego wykonania i rzeczywisty udział tego podmiotu. Rozstrzygnięcia nie ustaliłem."
+    ],
+    "k": [
+      "Jeśli bierzesz doświadczenie od partnera, spisz zakres jego udziału w kontrakcie.",
+      "Referencje powinny potwierdzać nie tylko wykonanie, ale i należyte wykonanie."
+    ],
+    "v": "Znam tylko fragmenty wyroku – nie wiem, kto wygrał."
+  },
+  {
+    "id": "vat",
+    "c": "zamowienia-publiczne",
+    "d": "2026-08-24",
+    "t": "Zła stawka VAT w ofercie: drobiazg, który potrafi kosztować przetarg",
+    "l": "W 2026 r. KIO wielokrotnie rozstrzygała, czy w zamówieniach mieszanych (roboty i zieleń) stosować jedną stawkę 23 proc.",
+    "p": [
+      "Spory dotyczyły m.in. spraw KIO 1090/26, 3576/26, 377/26 i 3714/26. W KIO 3714/26 (budowa budynku wielorodzinnego w trybie podstawowym) Izba zasądziła 5 000 zł kosztów od zamawiającego na rzecz odwołującego."
+    ],
+    "k": [
+      "Sprawdź w SWZ, czy zamawiający narzuca jedną stawkę.",
+      "Przy zamówieniach łączących drogę i zagospodarowanie zieleni zapytaj o stawkę przed ofertą."
+    ],
+    "v": "Rozstrzygnięć w pozostałych sprawach nie sprawdzałem."
+  },
+  {
+    "id": "grunt",
+    "c": "prawo-budowlane",
+    "d": "2026-06-02",
+    "t": "Ustna zgoda sąsiada to za mało: wyrok NSA o prawie do gruntu",
+    "l": "NSA (II OSK 556/24): brak dokumentów potwierdzających prawo do cudzej działki może samodzielnie uzasadniać nakaz rozbiórki.",
+    "p": [
+      "Sprawa dotyczyła legalizacji samowoli, w której obiekt wszedł na grunt sąsiada. Inwestor powoływał się na ustną zgodę sprzed lat – NSA uznał to za niewystarczające, a upływ czasu nie zwalnia z obowiązku wykazania prawa do gruntu (art. 49i ust. 1 pkt 2 lit. b)."
+    ],
+    "k": [
+      "Każde wejście w cudzy grunt (zaplecze, zjazd, rów) powinno mieć pisemną zgodę z datą i podpisem.",
+      "Zgody trzymaj w teczce kontraktowej."
+    ],
+    "v": "Zastosowanie do dróg (zjazdy, ogrodzenia, zaplecze) to moja interpretacja – wyrok dotyczył sprawy mieszkaniowej."
+  },
+  {
+    "id": "zakup",
+    "c": "prawo-budowlane",
+    "d": "2026-04-29",
+    "t": "Kupujesz działkę pod bazę lub wytwórnię? Samowola przechodzi na nabywcę",
+    "l": "NSA potwierdził, że nabycie nieruchomości z samowolą budowlaną nie zwalnia nowego właściciela z obowiązku jej legalizacji.",
+    "p": [
+      "Wyrok z 29 kwietnia 2026 r. oznacza, że kupujący przejmuje nie tylko prawa, ale i obowiązki wynikające z naruszeń prawa budowlanego."
+    ],
+    "k": [
+      "Przed zakupem sprawdź w nadzorze budowlanym, czy zabudowa ma pozwolenia.",
+      "W umowie wpisz oświadczenia sprzedawcy o legalności obiektów."
+    ],
+    "v": "Sygnatury nie ustaliłem (źródło: wpis kancelarii) – znajdź ją w bazie NSA."
+  },
+  {
+    "id": "leg",
+    "c": "prawo-budowlane",
+    "d": "2026-04-22",
+    "t": "Samowola sprzed lat: kiedy można ją jeszcze zalegalizować?",
+    "l": "Trzy wyroki NSA z 2026 r. uporządkowały zasady uproszczonej legalizacji obiektów stojących bez pozwolenia od ponad 20 lat.",
+    "p": [
+      "Nakaz rozbiórki wydany przed 19 września 2020 r., nawet nieostateczny, zamyka drogę do uproszczonej legalizacji (II OSK 1860/23). Samo wszczęcie sprawy przed tą datą jej nie wyklucza (II OSK 130/24). W trybie uproszczonym liczy się bezpieczeństwo techniczne, a nie zgodność z planem miejscowym (II OSK 169/24)."
+    ],
+    "k": [
+      "Dotyczy głównie obiektów, które firma kupuje lub dzierżawi.",
+      "Poproś o akta z nadzoru budowlanego przed decyzją."
+    ],
+    "v": "Wystarcza do orientacji, nie do decyzji w konkretnej sprawie."
+  },
+  {
+    "id": "rekord",
+    "c": "statystyki",
+    "d": "2026-11-27",
+    "t": "Rekord odwołań do KIO: co mówią liczby i gdzie są drogi",
+    "l": "W 2025 r. do KIO wpłynęło 5 986 odwołań – najwięcej w historii. Izba nie nadąża, a wyższe wpisy mają to zmienić.",
+    "p": [],
+    "k": [
+      "Przy planowaniu odwołania licz się z dłuższym czasem rozpoznania (średnio 34 dni w 2025 r.).",
+      "Pamiętaj, że blisko jedna trzecia odwołań kończy się zmianą czynności zamawiającego."
+    ],
+    "v": "Rok 2026 to szacunek prasowy. Odsetek spraw w terminie pochodzi z publikacji cytujących uzasadnienie projektu UD409."
+  }
+]
